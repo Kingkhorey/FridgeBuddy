@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style
+        name="Theme.FridgeBuddy"
+        parent="android:Theme.Material.Light.NoActionBar">
+
+        <!-- Transparent status bar for a modern edge-to-edge look. -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Transparent navigation bar for a consistent appearance. -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <!-- Default background for the application window. -->
+        <item name="android:windowBackground">@color/md_theme_light_background</item>
+
+        <!-- Hides the legacy action bar as the app uses a Compose top bar. -->
+        <item name="android:windowNoTitle">true</item>
+
+        <!-- Keeps classic title behaviour disabled for this theme. -->
+        <item name="android:windowActionBar">false</item>
+
+    </style>
+</resources>

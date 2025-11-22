@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FridgeBuddyame="notification_expiry_title">Items expiring soon</string>
+    <string name="notification_expiry_multiple">%1$s and %2$d other item(s) are expiring soon.</string>
+    <string name="notification_expiry_single">%1$s is expiring soon.</string>
+    <string name="notification_channel_expiry_name">Expiry reminders</string>
+    <string name="notification_channel_expiry_description">Notifies when items in the inventory are close to their expiry date.</string>
+    <string name="notification_expiry_title" />
+</resources>
